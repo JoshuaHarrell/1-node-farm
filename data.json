@@ -1,0 +1,35 @@
+[
+    {
+        "id": 0,
+        "productName": "Fresh Avocados",
+        "image": "🥑",
+        "from": "Spain",
+        "nutrients": "Vitamin B, Vitamin K",   
+        "quantity": "4 🥑",
+        "price": "6.50",
+        "organic": true,
+        "description": "A ripe avocado yeilds to gentle pressure when held in the palm of the hand
+        and squeezed. The fruit is not sweet, but distinctly and subtly flavored, with smooth
+        texture. The avocado is popular in vegetarian cuisine as a substitute for meats in 
+        sandwiches and salads because of its high fat content. Generally, avocado is served raw, 
+        though some cultivars, including the common 'Hass', can be cooked for a short time without
+        becoming bitter. It is used as the base for the Mexican dip known as guacamole, as well as a 
+        spread on corn tortillas or toast, served with spices."
+    },
+    {
+        "id": 1,
+        "productName": "Goat and Sheep Cheese",
+        "image": "🧀",
+        "from": "Portugal",
+        "nutrients": "Vitamin A, Calcium",   
+        "quantity": "250g",
+        "price": "5.00",
+        "organic": false,
+        "description": "Cheese is a dairy product, derived from milk and produced in a wide range of flavors,
+        textures, and forms by coagulation of the milk protein casein. It comprises proteins and fat from
+        milk, usually the milk of cows, buffalo, goats, or sheep. During production, the milk is usually
+        acidified, and adding the enzyme rennet causes coagulation. The solids are separated and pressed
+        into final form. Some cheeses have molds on the rind or throughout. Most cheeses melt at cooking
+        temperature."
+    }
+]
